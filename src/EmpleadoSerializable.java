@@ -7,9 +7,9 @@ public class EmpleadoSerializable {
 
             guardarArchivo guardar = new guardarArchivo();
             guardar.guardarBinario(lista);
-            System.out.println("Lista de libros guardados");
+            System.out.println("Lista de empleados guardados");
 
-            System.out.println("Leyendo lista de libros...");
+            System.out.println("Leyendo lista de empleados...");
 
             leerArchivo leer = new leerArchivo();
             leer.leerBinario();
